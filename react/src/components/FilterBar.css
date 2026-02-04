@@ -1,0 +1,108 @@
+/**
+ * FilterBar Styles
+ */
+
+.filter-bar {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.filter-row:last-child {
+  margin-bottom: 0;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  min-width: 150px;
+  flex: 1;
+}
+
+.filter-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.filter-input,
+.filter-select {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  transition: border-color 0.2s ease;
+}
+
+.filter-input:focus,
+.filter-select:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.1);
+}
+
+.status-filters {
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+
+.status-checkboxes {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.status-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.status-checkbox-label input[type="checkbox"] {
+  cursor: pointer;
+}
+
+.status-checkbox-text {
+  text-transform: capitalize;
+}
+
+.status-checkbox-text.status-active {
+  color: #155724;
+}
+
+.status-checkbox-text.status-pending {
+  color: #856404;
+}
+
+.status-checkbox-text.status-archived {
+  color: #6c757d;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .filter-row {
+    flex-direction: column;
+  }
+
+  .filter-group {
+    width: 100%;
+  }
+
+  .status-filters {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
